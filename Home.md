@@ -17,7 +17,7 @@
 
 [home]:https://github.com/Dan-escu/ONDA/wiki
 [overview]:https://github.com/Dan-escu/ONDA/wiki/Overview
-[aims]:https://https://github.com/Dan-escu/ONDA/wiki/Summary-of-Completed-Aims
+[aims]:https://github.com/Dan-escu/ONDA/wiki/Summary-of-Completed-Aims
 [outcome]:https://github.com/Dan-escu/ONDA/wiki/Outcomes
 [software]:https://github.com/Dan-escu/ONDA/wiki/Software
 [summary]:https://github.com/Dan-escu/ONDA/wiki/Summary
