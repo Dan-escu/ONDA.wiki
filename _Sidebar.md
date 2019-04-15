@@ -2,7 +2,7 @@
 * [Home][home]
 * [Overview][overview]
     * [Objectives][objectives]
-    * [Outcome}[outcome]
+    * [Outcome][outcome]
 * [Software][software]
     * [Summary][summary]
     * [User Stories & State Diagram][uml]
