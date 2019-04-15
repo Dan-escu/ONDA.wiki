@@ -1,7 +1,7 @@
 # Contents
 * [Home][home]
 * [Overview][overview]
-    * [Summary of Completed Aims][Summary of Completed Aims]
+    * [Summary of Completed Aims][aims]
     * [Outcome][outcome]
 * [Software][software]
     * [Summary][summary]
@@ -17,7 +17,7 @@
 
 [home]:https://github.com/Dan-escu/ONDA/wiki
 [overview]:https://github.com/Dan-escu/ONDA/wiki/Overview
-[Summary of Completed Aims]:https://https://github.com/Dan-escu/ONDA/wiki/Summary-of-Completed-Aims
+[aims]:https://https://github.com/Dan-escu/ONDA/wiki/Summary-of-Completed-Aims
 [outcome]:https://github.com/Dan-escu/ONDA/wiki/Outcomes
 [software]:https://github.com/Dan-escu/ONDA/wiki/Software
 [summary]:https://github.com/Dan-escu/ONDA/wiki/Summary
