@@ -1,1 +1,1 @@
-#Summary
+We have designed a program which samples PCM data, processes this data into an FFT and then outputs the frequency information to an LCD, in the form of musical notes.
