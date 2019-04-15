@@ -1,11 +1,16 @@
-## User Stories
+##Sequence Diagram
 <p align="center">
   <br><br>
   <img src="https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_sequence_diagram.png">
 </p>
+##State Diagram
 <p align="center">
   <br><br>
   <img src="https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_state_diagram.png">
 </p>
+## User Stories
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_user_stories.png">
+</p>
 
-Please find full details of these user stories in file at SmartGreenhouse/media/SmartGreenhouse User Stories.pdf.
