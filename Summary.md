@@ -9,5 +9,24 @@ The ONDA tuner is highly responsive, instantly detecting changes in frequency an
 ## The sampling rate:
 The sampling rate is 44.1 kHz, which is a common audio sampling frequency and captures all possible frequency ranges from musical instruments and the human voice.
 
+## Buffering of data:
+There are 8192 samples in the buffer. This value comes from the trade off between resolution and speed, as performing a Fast Fourier Transform is computationally expensive and time consuming. This means that the whilst a larger number of samples gives a higher resolution, it also takes a significant amount of time, thus affecting the real-time response of the ONDA tuner. The buffer itself is allocated a larger amount of memory than there are number of samples, to prevent segmentation faults.
+
+Buffering the data from the soundcard onto the Raspberry Pi for processing is the fasted method available. Alternatives, such as writing to a file and then reading from that file were explored but found to increase the latency significantly over using a buffer.
+
+## Number of channels:
+There are two for line-in and one for the built-in mic.
+
+## Bus protocol:
+I2S has been used because this is an audio application and other bus protocols such as I2C and SPI do not support the sampling frequencies required for audio. The I2S bus separates the audio data from the other signals (such as sub-coding and control) for simpler wiring and to achieve faster sampling [1].
+
+## Structure of the software in classes and reliability
+[talk about the classes, tests and debugging] [How much time is allocated to hard, software and debugging and how is this interleaved?]
+
+## Revision Control:
+Git has been used as the revision control software with GitHub used to host the ONDA remote repository. GitHub has enabled the team to  
 
 
+
+
+[1] https://www.sparkfun.com/datasheets/BreakoutBoards/I2SBUS.pdf
