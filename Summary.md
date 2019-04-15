@@ -22,6 +22,9 @@ I2S has been used because this is an audio application and other bus protocols s
 
 ## Structure of the software in classes and reliability
 [talk about the classes, tests and debugging] [How much time is allocated to hard, software and debugging and how is this interleaved?]
+For this project a variety of classes were introduced regarding the different requirements for the code. Classes provided by the fftw library were used to compute the fft of the sampled data due to their speed and intuitive implementation with C++. Three major classes were developed to perform the following functions: The detection of the fundamental frequency of the recorded data, the assignment of this frequency to a pitch that is displayed in the terminal and the assignment of the frequency to a pitch which is displayed in the LCD display. The classes contained within the ALSA library were used to record and sample the audio data. 
+
+The pitch detection was tested with a variety of sounds such as sine waves and stringed instruments. The results were most accurate with pure sine waves, partially due to the lack of harmonics but also due to the prolonged, constant sound. Many issues were encountered when debugging, these were mainly segmentation faults due to incorrect memory allocation of the sound buffer when used with the fft. These issues were resolved, resulting in functioning code for the required application. 
 
 ## Revision Control:
 Git has been used as the revision control software with GitHub used to host the ONDA remote repository. GitHub has enabled the team to  
