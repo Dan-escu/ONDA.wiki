@@ -5,7 +5,7 @@
     * [Outcome][outcome]
 * [Software][software]
     * [Summary][summary]
-    * [User Stories & State Diagram][uml]
+    * [Sequence Diagram, State Diagram & User Stories][uml]
     * [Documentation][documentation]
 * [Hardware][hardware]
     * [Component Choice & List][components]
