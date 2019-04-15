@@ -30,3 +30,4 @@
 [latency]:https://github.com/Dan-escu/ONDA/wiki/Latency
 [socialmedia]:https://github.com/Dan-escu/ONDA/wiki/Social-Media
 [todo]:https://github.com/Dan-escu/ONDA/wiki/To-Do
+[codec]:https://github.com/Dan-escu/ONDA/wiki/WM8731-Audio-Codec
