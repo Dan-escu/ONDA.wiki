@@ -1,9 +1,32 @@
-# ONDA
+# Contents
+* [Home][home]
+* [Overview][overview]
+    * [Objectives][objectives]
+    * [Outcome][outcome]
+* [Software][software]
+    * [Summary][summary]
+    * [User Stories & State Diagram][uml]
+    * [Documentation][documentation]
+* [Hardware][hardware]
+    * [Component Choice & List][components]
+    * [WM8731 Audio Codec][codec]
+* [Evaluation][evaluation]
+    * [Latency][latency]
+    * [Social Media][socialmedia]
+    * [To Do][todo]
 
-Project ONDA aims to develop a real-time, handheld musical instrument tuner, using a Raspberry Pi 3.
-
-## Overview
-
-This project uses a Raspberry Pi 3 in conjunction with custom made hardware and software, to process audio data and output frequency information to the user. A Raspberry Pi HAT audio card based on the Cirrus Logic WM8731 codec has been designed, capable of sampling audio data at rates of up to 96KHz. An LCD to display the frequency data is also featured. Software has been developed which is capable of both sampling PCM audio data, and calculating the FFT of this data The frequency information gained from the FFT analysis is used to send appropriate tuning messages to the LCD.
-
-
+[home]:https://github.com/Dan-escu/ONDA/wiki
+[overview]:https://github.com/Dan-escu/ONDA/wiki/Overview
+[objectives]:https://github.com/Dan-escu/ONDA/wiki/Objectives
+[outcome]:https://github.com/Dan-escu/ONDA/wiki/Outcomes
+[software]:https://github.com/Dan-escu/ONDA/wiki/Software
+[summary]:https://github.com/Dan-escu/ONDA/wiki/Summary
+[uml]:https://github.com/Dan-escu/ONDA/wiki/User-Stories-and-State-Diagrams
+[documentation]:https://github.com/Dan-escu/ONDA/wiki/Documentation
+[hardware]:https://github.com/Dan-escu/ONDA/wiki/Hardware
+[components]:https://github.com/Dan-escu/ONDA/wiki/Component-Choice-&-List
+[codec]:https://github.com/Dan-escu/ONDA/wiki/WM8731-Audio-Codec
+[evaluation]:https://github.com/Dan-escu/ONDA/wiki/Evaluation
+[latency]:https://github.com/Dan-escu/ONDA/wiki/Latency
+[socialmedia]:https://github.com/Dan-escu/ONDA/wiki/Social-Media
+[todo]:https://github.com/Dan-escu/ONDA/wiki/To-Do
