@@ -14,3 +14,7 @@ Few ADC's available offer driver support for the Raspberry Pi and as such, the c
 ## How to build
 
 The schematic for the audio card is provided in this branch, along with clear outlines of both sides of the PCB. The schematic and PCB were designed in OrCAD and the raw files are available on request. A bill of components is available [here](https://www.mouser.co.uk/ProjectManager/ProjectDetail.aspx?AccessID=6262cdf84a). An image of the PCB HAT can be seen below ![HAT](https://github.com/Dan-escu/ONDA/blob/Hardware-Documentation/ONDA_HAT.jpg).
+
+There are many surface mount components on the board and as such, care should be taken when soldering components. Along with this, the WM8731 codec is sensitive to static shocks and so care should be taken to avoid touching it directly. 
+
+Once the PCB is built, the LCD can be connected to the spare GPIO pins and programmed according to this guide [here] http://www.circuitbasics.com/raspberry-pi-lcd-set-up-and-programming-in-c-with-wiringpi/
