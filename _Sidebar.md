@@ -1,4 +1,4 @@
-# Navigate Wiki
+# Contents
 * [Home][home]
 * [Overview][overview]
     * [Objectives][objectives]
