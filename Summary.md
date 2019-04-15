@@ -7,5 +7,7 @@ The ONDA tuner listens for musical notes and displays them in real-time on the L
 The ONDA tuner is highly responsive, instantly detecting changes in frequency and displaying the corresponding note. The LCD screen thread is only woken up once the pitch detection algorithm has found the relevant fundamental frequency of the note. The LCD thread prints the note to the LCD screen whilst the main thread clears the input and output audio data arrays ready for the next set of audio data.
 
 ## The sampling rate:
-The sampling rate is 44.1 kHz, which is a common audio sampling frequency as the Nyquist frequency of the human voice must be greater than 40 kHz.
+The sampling rate is 44.1 kHz, which is a common audio sampling frequency and captures all possible frequency ranges from musical instruments and the human voice.
+
+
 
