@@ -1,11 +1,11 @@
 # Contents
 * [Home][home]
 * [Overview][overview]
-    * [Objectives][objectives]
+    * [Summary of Completed Aims][Summary of Completed Aims]
     * [Outcome][outcome]
 * [Software][software]
     * [Summary][summary]
-    * [User Stories & State Diagram][uml]
+    * [Sequence Diagram, State Diagram & User Stories][uml]
     * [Documentation][documentation]
 * [Hardware][hardware]
     * [Component Choice & List][components]
@@ -17,7 +17,7 @@
 
 [home]:https://github.com/Dan-escu/ONDA/wiki
 [overview]:https://github.com/Dan-escu/ONDA/wiki/Overview
-[objectives]:https://github.com/Dan-escu/ONDA/wiki/Objectives
+[Summary of Completed Aims]:https://https://github.com/Dan-escu/ONDA/wiki/Summary-of-Completed-Aims
 [outcome]:https://github.com/Dan-escu/ONDA/wiki/Outcomes
 [software]:https://github.com/Dan-escu/ONDA/wiki/Software
 [summary]:https://github.com/Dan-escu/ONDA/wiki/Summary
