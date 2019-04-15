@@ -9,7 +9,6 @@
     * [Documentation][documentation]
 * [Hardware][hardware]
     * [Component Choice & List][components]
-    * [WM8731 Audio Codec][codec]
 * [Evaluation][evaluation]
     * [Latency][latency]
     * [Social Media][socialmedia]
@@ -25,7 +24,6 @@
 [documentation]:https://github.com/Dan-escu/ONDA/wiki/Documentation
 [hardware]:https://github.com/Dan-escu/ONDA/wiki/Hardware
 [components]:https://github.com/Dan-escu/ONDA/wiki/Component-Choice-&-List
-[codec]:https://github.com/Dan-escu/ONDA/wiki/WM8731-Audio-Codec
 [evaluation]:https://github.com/Dan-escu/ONDA/wiki/Evaluation
 [latency]:https://github.com/Dan-escu/ONDA/wiki/Latency
 [socialmedia]:https://github.com/Dan-escu/ONDA/wiki/Social-Media
