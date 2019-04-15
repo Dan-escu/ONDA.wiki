@@ -1,8 +1,8 @@
 ## Release Strategy
-What is the release strategy / publication / publicity? How is that measured and deemed to be successful? 
+We have released a final version of the source code and will continue to publicise this through our social media channels. We will be keeping an eye on the file downloads to see how popular it is!
 
 ## Users
-Would users of social media or generally users would like it and share it?
+We have used Instagram as our main social media platform, due to its popularity and ease in communicating our project to other people. Facebook has also been used to promote the project. We've had some interactions with Instagram and this has been insightful and motivational.
 
 ## Social Media
 [Instagram](https://www.instagram.com/ondasounds/ "Instagram") -------> Follow us on Instagram for the most frequent updates from project ONDA
