@@ -1,1 +1,1 @@
-![](Documents/ONDA_user_stories.png)
+https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_sequence_diagram.png
