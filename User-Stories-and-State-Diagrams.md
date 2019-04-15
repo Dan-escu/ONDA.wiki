@@ -1,5 +1,7 @@
 #Sequence Diagram
 
+## Component choice
+
 <p align="center">
   <br><br>
   <img src="https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_sequence_diagram.png">
