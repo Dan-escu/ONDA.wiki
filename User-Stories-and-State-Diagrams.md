@@ -1,20 +1,18 @@
-#Sequence Diagram
-
-## Component choice
+## Sequence Diagram
 
 <p align="center">
   <br><br>
   <img src="https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_sequence_diagram.png">
 </p>
 
-#State Diagram
+## State Diagram
 
 <p align="center">
   <br><br>
   <img src="https://github.com/Dan-escu/ONDA/blob/master/Documents/ONDA_state_diagram.png">
 </p>
 
-#User Stories
+## User Stories
 
 <p align="center">
   <br><br>
