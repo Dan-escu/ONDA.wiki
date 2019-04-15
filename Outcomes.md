@@ -1,1 +1,1 @@
-Outcomes
+We have successfully met our initial aims, despite many setbacks and difficult problems to work through. We have successfully designed and created an audio card for the Raspberry Pi 3 (HAT), and combined this with additional hardware and software. The software has too been challenging, particularly when using the FFTW and ALSA. Overall, we are pleased with the outcomes of this project.
