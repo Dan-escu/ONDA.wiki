@@ -15,4 +15,18 @@
     * [Social Media][socialmedia]
     * [To Do][todo]
 
-[home]:
+[home]:https://github.com/Dan-escu/ONDA/wiki
+[overview]:https://github.com/Dan-escu/ONDA/wiki/Overview
+[objectives]:https://github.com/Dan-escu/ONDA/wiki/Objectives
+[outcome]:https://github.com/Dan-escu/ONDA/wiki/Outcomes
+[software]:https://github.com/Dan-escu/ONDA/wiki/Software
+[summary]:https://github.com/Dan-escu/ONDA/wiki/Summary
+[uml]:https://github.com/Dan-escu/ONDA/wiki/User-Stories-and-State-Diagrams
+[documentation]:https://github.com/Dan-escu/ONDA/wiki/Documentation
+[hardware]:https://github.com/Dan-escu/ONDA/wiki/Hardware
+[components]:https://github.com/Dan-escu/ONDA/wiki/Component-Choice-&-List
+[codec]:https://github.com/Dan-escu/ONDA/wiki/WM8731-Audio-Codec
+[evaluation]:https://github.com/Dan-escu/ONDA/wiki/Evaluation
+[latency]:https://github.com/Dan-escu/ONDA/wiki/Latency
+[socialmedia]:https://github.com/Dan-escu/ONDA/wiki/Social-Media
+[todo]:https://github.com/Dan-escu/ONDA/wiki/To-Do
