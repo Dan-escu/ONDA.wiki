@@ -17,4 +17,8 @@ The schematic for the audio card is provided in this branch, along with clear ou
 
 There are many surface mount components on the board and as such, care should be taken when soldering components. Along with this, the WM8731 codec is sensitive to static shocks and so care should be taken to avoid touching it directly. 
 
-Once the PCB is built, the LCD can be connected to the spare GPIO pins and programmed according to this guide [here](http://www.circuitbasics.com/raspberry-pi-lcd-set-up-and-programming-in-c-with-wiringpi/)
+Once the PCB is built, the LCD can be connected to the spare GPIO pins and programmed according to this guide [here](http://www.circuitbasics.com/raspberry-pi-lcd-set-up-and-programming-in-c-with-wiringpi/).
+
+Datasheets can be found in Documentation in the Master branch.
+
+Good luck!
