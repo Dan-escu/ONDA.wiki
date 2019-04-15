@@ -1,7 +1,7 @@
-##Release Strategy
+## Release Strategy
 What is the release strategy / publication / publicity? How is that measured and deemed to be successful? 
 
-##Users
+## Users
 Would users of social media or generally users would like it and share it?
 
 ## Social Media
